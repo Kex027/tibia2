@@ -1,0 +1,51 @@
+# ===============================================
+# Plik .gitattributes - Konfiguracja Git LFS
+# ===============================================
+
+# Włącz Git LFS dla dużych plików binarnych (Assetów)
+*.psd filter=lfs diff=lfs merge=lfs -text
+*.tga filter=lfs diff=lfs merge=lfs -text
+*.fbx filter=lfs diff=lfs merge=lfs -text
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+*.ogg filter=lfs diff=lfs merge=lfs -text
+*.ttf filter=lfs diff=lfs merge=lfs -text
+*.obj filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.unitypackage filter=lfs diff=lfs merge=lfs -text
+*.exr filter=lfs diff=lfs merge=lfs -text
+
+# Włącz specjalny sterownik 'unity' dla plików tekstowych Unity (YAML),
+# aby ułatwić rozwiązywanie konfliktów.
+*.unity text diff=unity
+*.prefab text diff=unity
+*.asset text diff=unity
+*.mat text diff=unity
+*.anim text diff=unity
+*.controller text diff=unity
+*.shad text diff=unity
+*.shader text diff=unity
+*.mask text diff=unity
+*.giparams text diff=unity
+*.physicMaterial2D text diff=unity
+*.flare text diff=unity
+*.physicMaterial text diff=unity
+*.fontsettings text diff=unity
+*.spriteatlas text diff=unity
+*.rendertexture text diff=unity
+*.overrideController text diff=unity
+*.mixer text diff=unity
+*.renderPipeline text diff=unity
+*.lighting text diff=unity
+*.overrideController text diff=unity
+*.playable text diff=unity
+*.stateMachine text diff=unity
+
+# Inne
+*.cs text eol=crlf indent=indent
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.rar filter=lfs diff=lfs merge=lfs -text
+*.7z filter=lfs diff=lfs merge=lfs -text
+*.mov filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.avi filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,47 @@
+# ===============================================
+# Standardowy plik .gitignore dla projektów Unity
+# ===============================================
+
+# -----------------------------------------------
+# 1. Foldery Generowane Automatycznie
+# Zawsze ignoruj: zawierają cache specyficzny dla danego komputera
+# -----------------------------------------------
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/UserSettings/
+/LocalPackages/
+
+# -----------------------------------------------
+# 2. Pliki Rozwiązań IDE (Visual Studio, Rider, etc.)
+# -----------------------------------------------
+*.csproj
+*.unityproj
+*.sln               # Plik rozwiązania Visual Studio/Rider
+*.suo
+*.user
+*.userprefs
+*.DS_Store          # Mac OS X
+Thumbs.db           # Windows
+Desktop.ini
+.vs/                # Folder Visual Studio
+
+# -----------------------------------------------
+# 3. Pliki Dzienników i Buildów
+# -----------------------------------------------
+*.log
+*.pdb               # Pliki debugowania
+*.pdb.meta
+/Assets/AssetStoreTools/
+/Assets/AssetStoreTools/Editor/
+
+# -----------------------------------------------
+# 4. Inne Pliki Tymczasowe
+# -----------------------------------------------
+/ScreenShots/
+/ExportedObj/
+/Il2cppOutput/
+/Unity.app/
+/Unity.exe
